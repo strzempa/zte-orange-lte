@@ -1,0 +1,14 @@
+configuration:
+  modem_host: {name: Modem address, description: Address of the ZTE web UI in your LAN.}
+  modem_password: {name: Modem password, description: Password of the modem web UI. Without it only basic status is read.}
+  modem_interval: {name: Modem read every (s)}
+  sms_keep_days: {name: Keep SMS (days), description: SMS older than this are deleted once a day (and with the button). 0 deletes all.}
+  sms_important_days: {name: Important SMS window (days)}
+  sms_important_pattern: {name: Important SMS pattern, description: Regular expression for operator SMS about validity / balance.}
+  orange_login: {name: Mój Orange login, description: Leave empty to disable the Orange part.}
+  orange_password: {name: Mój Orange password}
+  orange_number: {name: Prepaid number, description: Needed only when the account has several numbers.}
+  orange_interval_h: {name: Orange read every (h)}
+  base_topic: {name: MQTT base topic}
+  log_level: {name: Log level}
+  mqtt_override: {name: Manual MQTT broker, description: Use only without the Mosquitto broker add-on.}

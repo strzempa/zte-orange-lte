@@ -1,0 +1,51 @@
+name: ZTE LTE + Orange to MQTT
+version: "1.0.0"
+slug: zte_orange_lte
+url: https://github.com/strzempa/zte-orange-lte
+description: ZTE LTE modem (signal, transfer, operator SMS, reboot) and optional Mój Orange prepaid account (balance, data left, validity) in Home Assistant over MQTT.
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: services
+boot: auto
+services:
+  - mqtt:need
+options:
+  modem_host: 192.168.0.1
+  modem_password: ""
+  modem_interval: 300
+  sms_keep_days: 60
+  sms_important_days: 35
+  sms_important_pattern: "wa[zż]no|stan konta|saldo|do[lł]aduj|wygas|zablok|ko[nń]cz"
+  orange_login: ""
+  orange_password: ""
+  orange_number: ""
+  orange_interval_h: 24
+  base_topic: zte_lte
+  log_level: info
+  mqtt_override:
+    enabled: false
+    host: core-mosquitto
+    port: 1883
+    user: ""
+    password: ""
+schema:
+  modem_host: str
+  modem_password: password?
+  modem_interval: int(30,86400)
+  sms_keep_days: int(0,3650)
+  sms_important_days: int(1,365)
+  sms_important_pattern: str
+  orange_login: str?
+  orange_password: password?
+  orange_number: str?
+  orange_interval_h: float(1,720)
+  base_topic: str
+  log_level: list(debug|info|warning|error)
+  mqtt_override:
+    enabled: bool
+    host: str
+    port: port
+    user: str?
+    password: password?

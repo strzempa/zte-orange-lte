@@ -1,0 +1,14 @@
+configuration:
+  modem_host: {name: Adres modemu, description: Adres panelu WWW modemu ZTE w LAN.}
+  modem_password: {name: Hasło modemu, description: Hasło do panelu WWW modemu. Bez niego tylko podstawowy stan.}
+  modem_interval: {name: Odczyt modemu co (s)}
+  sms_keep_days: {name: Trzymaj SMS-y (dni), description: Starsze SMS-y są usuwane raz dziennie (i przyciskiem). 0 usuwa wszystkie.}
+  sms_important_days: {name: Okno ważnych SMS-ów (dni)}
+  sms_important_pattern: {name: Wzorzec ważnych SMS-ów, description: Wyrażenie regularne dla SMS-ów operatora o ważności / saldzie.}
+  orange_login: {name: Login Mój Orange, description: Puste = część Orange wyłączona.}
+  orange_password: {name: Hasło Mój Orange}
+  orange_number: {name: Numer na kartę, description: Potrzebny tylko, gdy na koncie jest kilka numerów.}
+  orange_interval_h: {name: Odczyt Orange co (h)}
+  base_topic: {name: Temat bazowy MQTT}
+  log_level: {name: Poziom logów}
+  mqtt_override: {name: Ręczny broker MQTT, description: Tylko bez dodatku Mosquitto broker.}
